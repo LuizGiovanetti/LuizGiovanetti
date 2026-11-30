@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=B57EDC&size=30&center=true&vCenter=true&lines=Bem-vindo(a)+ao+meu+GitHub!;Prazer,+meu+nome+é+Luiz+Eduardo!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=B57EDC&size=30&center=true&vCenter=true&lines= Bem-vindo(a)+ao+meu+GitHub! ; Prazer,+meu+nome+é+Luiz+Eduardo!" alt="Typing SVG" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=10000&color=B57EDC&height=30&separator=%3C&lines=Estudante+de+Engenharia+de+Computação+na+UTFPR-PB;Paraná,+Brasil" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=10000&color=B57EDC&height=30&separator=%3C&lines=Estudante+de+Engenharia+de+Computação+na+UTFPR-PB; + Paraná,+Brasil" alt="Typing SVG" />
 </div>
 
 <div align="center" justify-items="space-between">
