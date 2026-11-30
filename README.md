@@ -1,7 +1,9 @@
 <div align="center">
   <a href="https://github.com/LuizGiovanetti/UTFPR-PB">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LuizGiovanetti&repo=UTFPR-PB&theme=midnight-purple&hide_border=true&title_color=B57EDC&icon_color=B57EDC" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LuizGiovanetti&repo=UTFPR-PB&theme=midnight-purple&title_color=B57EDC&icon_color=B57EDC&hide_border=true" alt="UTFPR-PB" />
   </a>
+  <br>
+  <b>Projetos da faculdade</b>
 </div>
 
 <br>
