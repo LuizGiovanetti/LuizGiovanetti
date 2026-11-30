@@ -33,7 +33,6 @@
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,py,html,css,js,postgres,latex,arduino,git,github" />
-  <img src="(https://play-lh.googleusercontent.com/lkdZJWpFQL7k5GDXYMk0KNnFSkbEQ3fN1AuFTINEGbrmUarxCSYTJEHwep_aL7KlqanohDqkuib5pYpA06g9Og)" height="48px" style="margin-bottom: -10px;" />
 </div>
 
 <div align="center">
