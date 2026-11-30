@@ -1,4 +1,12 @@
 <div align="center">
+  <a href="https://github.com/LuizGiovanetti/UTFPR-PB">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=LuizGiovanetti&repo=UTFPR-PB&theme=midnight-purple&hide_border=true&title_color=B57EDC&icon_color=B57EDC" />
+  </a>
+</div>
+
+<br>
+
+<div align="center">
   <h1>Bem-vindo(a) ao meu GitHub!</h1>
   <h3>Prazer, meu nome é Luiz Eduardo!</h3>
 </div>
