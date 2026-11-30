@@ -4,7 +4,6 @@
 </div>
 
 <div align="center">
-  <!-- Selos animados e estáveis (não cortam o texto) -->
   <img src="https://img.shields.io/badge/Localização-Paraná,%20Brasil-B57EDC?style=for-the-badge&logo=google-maps&logoColor=white" alt="Localização" />
   <img src="https://img.shields.io/badge/Curso-Engenharia%20de%20Computação-B57EDC?style=for-the-badge&logo=study&logoColor=white" alt="Curso" />
   <img src="https://img.shields.io/badge/Instituição-UTFPR--PB-B57EDC?style=for-the-badge&logo=academia&logoColor=white" alt="Instituição" />
@@ -15,7 +14,7 @@
 <table align="center" border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&rank_icon=github&theme=midnight-purple&include_all_commits=true&count_private=true&title_color=B57EDC&icon_color=B57EDC&hide_border=true" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&rank_icon=github&theme=midnight-purple&count_private=true&title_color=B57EDC&icon_color=B57EDC&hide_border=true" width="100%" />
     </td>
     <td align="center" width="50%">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGiovanetti&layout=compact&theme=midnight-purple&title_color=B57EDC&hide_border=true" width="100%" />
