@@ -33,7 +33,7 @@
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,py,html,css,js,postgres,latex,arduino,git,github" />
-  <img src="https://img.shields.io/badge/-Fusion_360-F37021?style=for-the-badge&logo=autodesk&logoColor=white" style="height: 48px; margin-bottom: -12px; margin-left: 5px;" />
+  <img src="(https://play-lh.googleusercontent.com/lkdZJWpFQL7k5GDXYMk0KNnFSkbEQ3fN1AuFTINEGbrmUarxCSYTJEHwep_aL7KlqanohDqkuib5pYpA06g9Og)" height="48px" style="margin-bottom: -10px;" />
 </div>
 
 <div align="center">
