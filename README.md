@@ -1,13 +1,4 @@
 <div align="center">
-  <br>
-  <h3>📁 <a href="https://github.com/LuizGiovanetti/UTFPR-PB">UTFPR-PB</a></h3>
-  <p>Projetos da faculdade: Graduação, IC, Extensão e Mestrado</p>
-  <br>
-</div>
-
-<br>
-
-<div align="center">
   <h1>Bem-vindo(a) ao meu GitHub!</h1>
   <h3>Prazer, meu nome é Luiz Eduardo!</h3>
 </div>
@@ -16,6 +7,13 @@
   <img src="https://img.shields.io/badge/Localização-Paraná,%20Brasil-B57EDC?style=for-the-badge&logo=google-maps&logoColor=white" alt="Localização" />
   <img src="https://img.shields.io/badge/Curso-Engenharia%20de%20Computação-B57EDC?style=for-the-badge&logo=study&logoColor=white" alt="Curso" />
   <img src="https://img.shields.io/badge/Instituição-UTFPR--PB-B57EDC?style=for-the-badge&logo=academia&logoColor=white" alt="Instituição" />
+</div>
+
+<div align="center">
+  <br>
+  <h3>📁 <a href="https://github.com/LuizGiovanetti/UTFPR-PB">UTFPR-PB</a></h3>
+  <p>Projetos da faculdade: Graduação, IC, Extensão e Mestrado</p>
+  <br>
 </div>
 
 <br>
