@@ -1,7 +1,7 @@
 <div align="center">
   <br>
   <h3>📁 <a href="https://github.com/LuizGiovanetti/UTFPR-PB">UTFPR-PB</a></h3>
-  <p>Projetos da faculdade: Graduação, Extensão e Mestrado</p>
+  <p>Projetos da faculdade: Graduação, IC, Extensão e Mestrado</p>
   <br>
 </div>
 
