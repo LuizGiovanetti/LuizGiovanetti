@@ -1,15 +1,24 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=B57EDC&size=30&center=true&vCenter=true&lines= Bem-vindo(a)+ao+meu+GitHub! ; Prazer,+meu+nome+é+Luiz+Eduardo!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=B57EDC&size=30&center=true&vCenter=true&lines=Bem-vindo(a)+ao+meu+GitHub!;Prazer,+meu+nome+é+Luiz+Eduardo!" alt="Typing SVG" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=10000&color=B57EDC&height=30&separator=%3C&lines=Estudante+de+Engenharia+de+Computação+na+UTFPR-PB; + Paraná,+Brasil" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=10000&color=B57EDC&height=30&separator=%3C&lines=Estudante+de+Engenharia+de+Computação+na+UTFPR-PB;Paraná,+Brasil" alt="Typing SVG" />
 </div>
 
-<div align="center" justify-items="space-between">
-  <img src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&rank_icon=github&theme=midnight-purple&include_all_commits=true&count_private=true&title_color=B57EDC&icon_color=B57EDC" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGiovanetti&layout=compact&theme=midnight-purple&title_color=B57EDC" width="48%" />
-</div>
+<br>
+
+<!-- Tabela invisível para forçar os dois cartões a ficarem do mesmo tamanho e lado a lado -->
+<table align="center" border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&rank_icon=github&theme=midnight-purple&include_all_commits=true&count_private=true&title_color=B57EDC&icon_color=B57EDC&hide_border=true" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGiovanetti&layout=compact&theme=midnight-purple&title_color=B57EDC&hide_border=true" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br>
 
