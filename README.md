@@ -1,29 +1,30 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=8A2BE2&size=30&center=true&vCenter=true&width=1000&lines=Bem-vindo(a)+ao+meu+GitHub!;Prazer,+meu+nome+é+Luiz+Eduardo!+:%29" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&color=B57EDC&size=30&center=true&vCenter=true&width=1000&lines=Bem-vindo(a)+ao+meu+GitHub!;Prazer,+meu+nome+é+Luiz+Eduardo!" alt="Typing SVG" />
 </div>
 
 <div> <br> </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=10000&color=8A2BE2&height=30&width=790&random=false&separator=%3C&lines=Paraná,+Brasil;Estudante+na+UTFPR-PB;Portfólio+em+construção" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=10000&color=B57EDC&height=30&width=790&random=false&separator=%3C&lines=Estudante+de+Engenharia+de+Computação+na+UTFPR-PB;Paraná,+Brasil" alt="Typing SVG" />
 </div>
 
 <div align="center" justify-items="space-between">
-  <img src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&rank_icon=github&theme=midnight-purple&include_all_commits=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGiovanetti&layout=compact&theme=midnight-purple" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&rank_icon=github&theme=midnight-purple&include_all_commits=true&count_private=true&title_color=B57EDC&icon_color=B57EDC" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGiovanetti&layout=compact&theme=midnight-purple&title_color=B57EDC" width="48%" />
 </div>
 
 <br>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuizGiovanetti&bg_color=000000&color=8a2bee&line=8a2be2&point=330551&area=true&hide_border=true" width="100%" />
-</div>
-
 <div align="center" justify-items="space-between" border-top="200px">
-  <img src="https://skillicons.dev/icons?i=c,java,html,css,js,py,mysql,github,latex,arduino,git" />
+  <!-- Removi mysql, adicionei postgresql e c++ -->
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,py,html,css,js,postgres,latex,arduino,git,github" />
 </div>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=10000&color=8A2BE2&background=CE90DE00&random=false&width=1500&height=52&lines=------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------)
+<div align="center">
+  <br>
+  <hr width="80%" color="#B57EDC">
+  <br>
+</div>
 
 <div align="center" justify-items="space-between"> 
   <a href="https://www.instagram.com/luiz_giovanetti/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
@@ -34,6 +35,6 @@
 
 <div align="center">
   <br>
-  <p align="center"><img width="15%" align="center" src="https://komarev.com/ghpvc/?username=LuizGiovanetti&color=blueviolet" alt="Profile Views" /></p>
+  <p align="center"><img width="15%" align="center" src="https://komarev.com/ghpvc/?username=LuizGiovanetti&color=B57EDC" alt="Profile Views" /></p>
   <br>
 </div>
