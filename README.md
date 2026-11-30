@@ -1,14 +1,17 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=B57EDC&size=30&center=true&vCenter=true&lines=Bem-vindo(a)+ao+meu+GitHub!;Prazer,+meu+nome+é+Luiz+Eduardo!" alt="Typing SVG" />
+  <h1>Bem-vindo(a) ao meu GitHub!</h1>
+  <h3>Prazer, meu nome é Luiz Eduardo!</h3>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=10000&color=B57EDC&height=30&separator=%3C&lines=Estudante+de+Engenharia+de+Computação+na+UTFPR-PB;Paraná,+Brasil" alt="Typing SVG" />
+  <!-- Selos animados e estáveis (não cortam o texto) -->
+  <img src="https://img.shields.io/badge/Localização-Paraná,%20Brasil-B57EDC?style=for-the-badge&logo=google-maps&logoColor=white" alt="Localização" />
+  <img src="https://img.shields.io/badge/Curso-Engenharia%20de%20Computação-B57EDC?style=for-the-badge&logo=study&logoColor=white" alt="Curso" />
+  <img src="https://img.shields.io/badge/Instituição-UTFPR--PB-B57EDC?style=for-the-badge&logo=academia&logoColor=white" alt="Instituição" />
 </div>
 
 <br>
 
-<!-- Tabela invisível para forçar os dois cartões a ficarem do mesmo tamanho e lado a lado -->
 <table align="center" border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td align="center" width="50%">
@@ -22,7 +25,7 @@
 
 <br>
 
-<div align="center" justify-items="space-between" border-top="200px">
+<div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,py,html,css,js,postgres,latex,arduino,git,github" />
 </div>
 
@@ -32,7 +35,7 @@
   <br>
 </div>
 
-<div align="center" justify-items="space-between"> 
+<div align="center"> 
   <a href="https://www.instagram.com/luiz_giovanetti/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
   <a href="mailto:lealbanog@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a> 
   <a href="https://www.linkedin.com/in/luiz-eduardo-albano-giovanetti-1b430121b" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
