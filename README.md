@@ -21,7 +21,7 @@
 <table align="center" border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&rank_icon=github&theme=midnight-purple&count_private=true&title_color=B57EDC&icon_color=B57EDC&hide_border=true" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&show_icons=true&theme=midnight-purple&count_private=true&title_color=B57EDC&icon_color=B57EDC&hide_border=true" width="100%" />
     </td>
     <td align="center" width="50%">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGiovanetti&layout=compact&theme=midnight-purple&title_color=B57EDC&hide_border=true" width="100%" />
