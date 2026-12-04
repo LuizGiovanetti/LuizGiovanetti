@@ -1,8 +1,8 @@
-<h1 align="center"> Olá, eu sou o Luiz Eduardo!</h1>
+<h1 align="center">Olá, eu sou o Luiz Eduardo!</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Curso-Engenharia%20de%20Computação-B57EDC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Instituição-UTFPR%20-%20Pato%20Branco-B57EDC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Curso-Engenharia%20de%20Computação-B57EDC?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Instituição-UTFPR--PB-B57EDC?style=for-the-badge"/>
 </p>
 
 <p align="center">
@@ -18,11 +18,11 @@
     <img src="https://img.shields.io/badge/Lattes-B57EDC?style=for-the-badge"/>
   </a>
 
-  <img src="https://komarev.com/ghpvc/?username=LuizGiovanetti&style=for-the-badge&color=B57EDC"/>
+  <img src="https://komarev.com/ghpvc/?username=LuizGiovanetti&style=for-the-badge&color=B57EDC&label=Profile%20Views"/>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&lines=Computer+Engineering;Software+Development;Embedded+Systems;Parallel+Computing;Hardware+Projects;3D+Printing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&lines=Computer+Engineering;Software+Development;Embedded+Systems;Parallel+Computing;Hardware+Projects;3D+Printing"/>
 </p>
 
 ---
@@ -39,7 +39,7 @@ Projetos da faculdade: Graduação, Iniciação Científica, Extensão e Mestrad
 
 # Tech Stack
 
-### Linguagens
+<h3 align="center">Linguagens</h3>
 
 <p align="center">
 
@@ -57,7 +57,7 @@ Projetos da faculdade: Graduação, Iniciação Científica, Extensão e Mestrad
 
 </p>
 
-### Desenvolvimento
+<h3 align="center">Desenvolvimento</h3>
 
 <p align="center">
 
@@ -65,44 +65,44 @@ Projetos da faculdade: Graduação, Iniciação Científica, Extensão e Mestrad
 
 <img src="https://img.shields.io/badge/GitHub-B57EDC?style=for-the-badge&logo=github&logoColor=white"/>
 
+<img src="https://img.shields.io/badge/Linux-B57EDC?style=for-the-badge&logo=linux&logoColor=white"/>
+
 <img src="https://img.shields.io/badge/LaTeX-B57EDC?style=for-the-badge&logo=latex&logoColor=white"/>
 
 </p>
 
-### Hardware & Embarcados
+<h3 align="center">Hardware & Sistemas Embarcados</h3>
 
 <p align="center">
 
 <img src="https://img.shields.io/badge/Arduino-B57EDC?style=for-the-badge&logo=arduino&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/MSP430-B57EDC?style=for-the-badge"/>
-
 <img src="https://img.shields.io/badge/STM32-B57EDC?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/MSP430-B57EDC?style=for-the-badge"/>
 
 </p>
 
-### CAD & Fabricação Digital
+<h3 align="center">Impressão 3D & CAD</h3>
 
 <p align="center">
 
 <img src="https://img.shields.io/badge/Fusion%20360-B57EDC?style=for-the-badge&logo=autodesk&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/PrusaSlicer-B57EDC?style=for-the-badge"/>
-
 <img src="https://img.shields.io/badge/Bambu%20Studio-B57EDC?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/PrusaSlicer-B57EDC?style=for-the-badge"/>
 
 <img src="https://img.shields.io/badge/3D%20Printing-B57EDC?style=for-the-badge"/>
 
 </p>
 
+---
+
 # Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuizGiovanetti&layout=compact&hide_border=true&bg_color=00000000&title_color=B57EDC&text_color=8B949E"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LuizGiovanetti&layout=compact&include_all_commits=true&langs_count=8&hide_border=true&bg_color=00000000&title_color=B57EDC&text_color=8B949E"/>
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=LuizGiovanetti&show_icons=true&hide_border=true&bg_color=00000000&title_color=B57EDC&icon_color=B57EDC&text_color=8B949E"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=LuizGiovanetti&theme=midnight-purple&hide_border=true"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=LuizGiovanetti&show_icons=true&hide_border=true&bg_color=00000000&title_color=B57EDC&icon_color=B57EDC&text_color=8B949E"/>
 </p>
