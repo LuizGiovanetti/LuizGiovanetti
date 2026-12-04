@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&lines=Computer+Engineering;Software+Development;Embedded+Systems;Parallel+Computing;Hardware+Projects;3D+Printing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=B57EDC&center=true&vCenter=true&width=700&lines=Computer+Engineering;Embedded+Systems;3D+Printing+%26+CAD;Software+Development;Open+Source+Projects;Research+%26+Extension"/>
 </p>
 
 ---
